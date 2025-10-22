@@ -1,0 +1,90 @@
+
+#rubrik {
+    text-align: center;
+}
+
+div {
+    border: 3px solid #D6001C;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+#back_div {
+    background-image: url(./img/snow_winter_trees.jpg);
+    background-size: 100% 100%;
+    height: 250px;
+}
+
+#nav_div {
+    margin: 10px;
+}
+
+nav {
+    padding: 10px 0px 5px 0px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#link_nav_div {
+    border: 4px solid black;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#nav_div img {
+    height: 30px;
+}
+
+#christmas {
+    font-family: "Mountains of Christmas";
+    text-align: center;
+    margin: 40px 0px 50px 0px;
+}
+
+#main_div {
+    min-height: 45vh;
+    display: flex;
+    flex-direction: row;
+}
+
+#aside_div {
+    min-width: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-center;
+    a {
+        font-size: 16px;
+    }
+    a img {
+        display: block;
+    }
+}
+
+#aside_div img {
+    height: 20px;
+    border: 3px solid black;
+    border-radius: 5px;
+}
+
+#aside_div_link {
+    border: none;
+    display: flex;
+    justify-content: center;
+    margin: 5px 0px 5px 0px;
+}
+
+#article_div {
+
+}
+
+#höger_div {
+    width: 50px;
+    img {
+        width: 50px;
+        height: -webkit-fill-available;
+    }
+}
+
+#foot_div {
+    text-align: center;
+}
